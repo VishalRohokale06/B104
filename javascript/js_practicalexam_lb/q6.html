@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let sentence = prompt("Enter sentence here")
+        let len = sentence.length
+        let count = 0;
+        let vowel = "aeiouAEIOU"
+        let vcount = 0;
+        let consonant = 0;
+
+        for(let i=0;i<len;i++){
+            if(sentence[i]==" "){
+                count++
+            }
+        }
+
+        for(let i=0;i<len;i++){
+            if(vowel.includes(sentence[i])){
+                vcount++
+            }
+        }
+
+        for(let i=0;i<len;i++){
+            if(!(vowel.includes(sentence[i])) && sentence[i]!==" "){
+                consonant++
+            }
+        }
+
+        rsen = sentence.split(" ")
+        reverse = ""
+        max = rsen[0].length
+        maxw = ""
+
+
+        for(i=rsen.length-1;i>=0;i--){
+            reverse += rsen[i]
+            if(rsen[i].length > max){
+                max = rsen[i].length
+                maxw = rsen[i]
+            } 
+   
+        }
+
+        console.log("Total number of characters:"+(len-count))
+        console.log("Total number of vowels:"+vcount)
+        console.log("Total number of consonant:"+consonant)
+        console.log("Total number of space:"+count)
+        console.log("Reverse sentence:"+reverse)
+        console.log("Longest word:"+maxw)
+
+    </script>
+</body>
+</html>
