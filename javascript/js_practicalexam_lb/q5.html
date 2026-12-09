@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let username = prompt("Enter Username here")
+
+        let isValid = true
+        let hasNumber=false
+
+        if(username.length<5) isValid = false
+
+        for(let i=0;i<username.length;i++){
+            if(username[i]==" "){
+                isValid = false
+            }
+        }
+
+        if(!((username[0]>='A' && username[0]<='Z') || (username[0]>='a' && username[0]<='z'))) isValid=false
+
+        for(let i=0;i<username.length;i++){
+            if(username[i]>='0' && username[i]<='9'){
+                hasNumber = true
+                break
+            }
+        }
+
+        last = username.length-1
+        if(!(username[last]>='0' && username[last]<='9')) isValid=false
+
+        if(isValid && hasNumber){
+            console.log("Username is valid")
+        }else{
+            console.log("Username is not valid")
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n = prompt("Enter value:")
+
+        let line = ""
+
+        for(let i=1;i<=n;i++){
+            line = ""
+            for(let j=1;j<=i;j++){
+                line += j
+            }
+            console.log(line)
+        }
+
+        for(let i=n;i>0;i--){
+            line = ""
+            for(j=1;j<=i;j++){
+                line+=j                
+            }
+            console.log(line)
+        }
+    </script>
+</body>
+</html>
