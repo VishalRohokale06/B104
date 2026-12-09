@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let units = prompt("Enter units")
+
+        
+
+            let bill = 0;
+            let surCharge = 0;
+
+            if(units<=100){
+                bill += units*2
+            }else if(units>100 && units<=200){
+                bill += units*3
+                
+            }else{
+                bill += units*5
+            }
+
+            if(bill > 1000){
+                surCharge = bill * 0.05
+            }
+
+            let finalbill = surCharge + bill
+ 
+            console.log(`Units consumed: ${units}`)
+            console.log("Electricity charges:" + bill)
+            console.log("surCharge:" + surCharge)
+            console.log("finalbill:" + finalbill)
+        
+    </script>
+</body>
+</html>
